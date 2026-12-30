@@ -111,7 +111,7 @@ class Blockchain:
 # CREATE OUR BLOCKCHAIN
 print("STARTING BLOCKCHAIN MINING")
 
-my_blockchain = Blockchain(difficulty=10)
+my_blockchain = Blockchain(difficulty=5)
 
 # ADD TRANSACTIONS
 my_blockchain.add_block(
